@@ -14,6 +14,7 @@ export interface SiteConfig {
 export type ProjectCategory =
   | "All"
   | "Web Development"
+  | "Mobile Development"
   | "Data Science"
   | "Machine Learning";
 
@@ -23,11 +24,15 @@ export interface Project {
   goal: string;
   keyFeatures: string[];
   description: string;
-  category: "Web Development" | "Data Science" | "Machine Learning";
+  category:
+    | "Web Development"
+    | "Mobile Development"
+    | "Data Science"
+    | "Machine Learning";
   tags: string[];
   githubUrl: string;
   liveUrl?: string;
   imageUrl?: string;
+  imageOrientation?: "landscape" | "portrait";
   featured?: boolean;
 }
-

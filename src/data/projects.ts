@@ -18,7 +18,44 @@ export const PROJECTS: Project[] = [
     githubUrl: "https://github.com/faizan-523/Sales-Analysis-System",
     liveUrl: "https://apexpulse-sales-analytics.vercel.app/",
     imageUrl: "/images/projects/sales-analysis.jpg",
+    imageOrientation: "landscape",
     featured: true,
+  },
+  {
+    id: "pulse-ai-coach",
+    title: "Pulse – Real-Time AI Coach with Live Camera Feedback",
+    goal: "Deliver real-time AI fitness coaching using live camera pose detection and workout tracking on mobile devices.",
+    keyFeatures: [
+      "Live camera-based pose detection powered by Google ML Kit",
+      "Real-time workout feedback and exercise tracking",
+      "Cross-platform mobile interface built with Flutter and Dart",
+      "Firebase integration for mobile app services",
+    ],
+    description:
+      "An AI-powered fitness coaching mobile app featuring live camera-based pose detection, exercise tracking and real-time workout feedback.",
+    category: "Mobile Development",
+    tags: ["Flutter", "Dart", "Firebase", "Google ML Kit"],
+    githubUrl:
+      "https://github.com/faizan-523/Pulse-Real-Time-AI-Coach-with-Live-Camera-Feedback",
+    imageOrientation: "portrait",
+    featured: true,
+  },
+  {
+    id: "foodiehub",
+    title: "FoodieHub",
+    goal: "Provide a streamlined food ordering mobile experience backed by Firebase authentication and Firestore.",
+    keyFeatures: [
+      "Cross-platform food ordering mobile app built with Flutter",
+      "Secure user authentication with Firebase",
+      "Real-time menu and order data via Cloud Firestore",
+      "Clean, responsive mobile UI written in Dart",
+    ],
+    description:
+      "A Flutter-based food ordering mobile application with Firebase authentication and Firestore integration.",
+    category: "Mobile Development",
+    tags: ["Flutter", "Dart", "Firebase", "Cloud Firestore"],
+    githubUrl: "https://github.com/faizan-523/FoodieHub",
+    imageOrientation: "portrait",
   },
   {
     id: "workforge",
@@ -37,6 +74,7 @@ export const PROJECTS: Project[] = [
     githubUrl: "https://github.com/faizan-523/WorkForge",
     liveUrl: "https://work-forge-seven.vercel.app/",
     imageUrl: "/images/projects/workforge.jpg",
+    imageOrientation: "landscape",
   },
   {
     id: "furniturelux",
@@ -55,6 +93,7 @@ export const PROJECTS: Project[] = [
     githubUrl: "https://github.com/faizan-523/Furniture-lux",
     liveUrl: "https://furniture-lux.vercel.app/",
     imageUrl: "/images/projects/furniturelux.jpg",
+    imageOrientation: "landscape",
   },
   {
     id: "chronicle-blog",
@@ -72,6 +111,6 @@ export const PROJECTS: Project[] = [
     tags: ["Next.js", "TypeScript", "Prisma", "PostgreSQL"],
     githubUrl: "https://github.com/faizan-523/Chronicle-Blog",
     imageUrl: "/images/projects/chronicle-blog.jpg",
+    imageOrientation: "landscape",
   },
 ];
-
