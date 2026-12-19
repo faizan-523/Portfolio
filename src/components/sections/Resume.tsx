@@ -13,7 +13,7 @@ export function Resume() {
             Resume
           </h2>
           <p className="max-w-2xl text-base text-zinc-400 sm:text-lg">
-            Detailed overview of technical skills, full-stack experience, education, and project accomplishments.
+            Detailed overview of technical skills, full-stack web and Flutter mobile app development experience, education, and project accomplishments.
           </p>
         </div>
 
@@ -34,24 +34,26 @@ export function Resume() {
               </div>
 
               <h3 className="text-2xl font-bold tracking-tight text-zinc-100 sm:text-3xl">
-                Muhammad Faizan &mdash; Full-Stack Web Developer
+                Muhammad Faizan &mdash; Full Stack &amp; Mobile App Developer
               </h3>
 
               <p className="text-sm leading-relaxed text-zinc-400 sm:text-base">
-                Includes comprehensive details on production web development, frontend architecture, backend RESTful APIs, database engineering (PostgreSQL, MongoDB), and academic coursework.
+                Includes comprehensive details on full-stack web development, cross-platform Flutter mobile app development, frontend architecture, backend RESTful APIs, database engineering (PostgreSQL, MongoDB, Firebase), and academic coursework.
               </p>
 
               {/* Highlights Summary Grid */}
-              <div className="grid grid-cols-2 gap-4 pt-2 sm:grid-cols-3">
-                <div className="rounded-lg border border-zinc-800/80 bg-zinc-900/60 p-3">
+              <div className="grid grid-cols-2 gap-3 pt-2 sm:grid-cols-4 sm:gap-4">
+                <div className="col-span-2 rounded-lg border border-zinc-800/80 bg-zinc-900/60 p-3">
                   <span className="text-xs font-medium text-zinc-500">Focus</span>
-                  <p className="text-sm font-semibold text-zinc-200">Full-Stack Dev</p>
+                  <p className="text-sm font-semibold text-zinc-200">
+                    Full Stack &amp; Mobile App Development
+                  </p>
                 </div>
                 <div className="rounded-lg border border-zinc-800/80 bg-zinc-900/60 p-3">
                   <span className="text-xs font-medium text-zinc-500">Education</span>
                   <p className="text-sm font-semibold text-zinc-200">BS CS (IST)</p>
                 </div>
-                <div className="rounded-lg border border-zinc-800/80 bg-zinc-900/60 p-3 col-span-2 sm:col-span-1">
+                <div className="rounded-lg border border-zinc-800/80 bg-zinc-900/60 p-3">
                   <span className="text-xs font-medium text-zinc-500">Format</span>
                   <p className="text-sm font-semibold text-zinc-200">PDF Document</p>
                 </div>

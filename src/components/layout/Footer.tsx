@@ -31,8 +31,8 @@ export function Footer() {
                 Muhammad Faizan
               </span>
             </Link>
-            <p className="text-xs text-zinc-500 max-w-xs">
-              Web Developer &amp; Data Science Enthusiast building modern, performant web applications.
+            <p className="max-w-sm text-xs leading-relaxed text-zinc-400">
+              Full Stack &amp; Mobile App Developer building modern web applications and powerful cross-platform mobile experiences.
             </p>
           </div>
 
