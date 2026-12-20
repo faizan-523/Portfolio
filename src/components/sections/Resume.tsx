@@ -64,7 +64,7 @@ export function Resume() {
             <div className="flex w-full flex-col gap-3 sm:w-auto sm:flex-row lg:flex-col shrink-0">
               {/* View Resume Button */}
               <a
-                href="/resume/Faizan_Resume.pdf"
+                href="/resume/Muhammad_Faizan_CV.pdf"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex h-11 items-center justify-center gap-2 rounded-lg bg-zinc-100 px-6 text-sm font-semibold text-zinc-900 transition-colors hover:bg-zinc-200 focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
@@ -93,8 +93,8 @@ export function Resume() {
 
               {/* Download Resume Button */}
               <a
-                href="/resume/Faizan_Resume.pdf"
-                download="Faizan_Resume.pdf"
+                href="/resume/Muhammad_Faizan_CV.pdf"
+                download="Muhammad_Faizan_CV.pdf"
                 className="inline-flex h-11 items-center justify-center gap-2 rounded-lg border border-zinc-800 bg-zinc-900/80 px-6 text-sm font-semibold text-zinc-200 transition-colors hover:border-zinc-700 hover:bg-zinc-800 hover:text-white focus:outline-none focus-visible:ring-2 focus-visible:ring-sky-400"
               >
                 <svg
